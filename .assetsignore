@@ -1,0 +1,9 @@
+.git
+.nojekyll
+CNAME
+.assetsignore
+_redirects
+_headers
+wrangler.jsonc
+.wrangler
+node_modules
