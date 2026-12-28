@@ -2,6 +2,8 @@
   "name": "ismarruznic",
   "compatibility_date": "2026-12-28",
   "workers_dev": true,
+  "preview_urls": false,
+  "routes": [{ "pattern": "ismarruznic.com/*", "zone_name": "ismarruznic.com" }],
   "assets": {
     "directory": "./",
     "html_handling": "none",
